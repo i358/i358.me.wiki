@@ -3,6 +3,9 @@
 
 Bu sayfa 2 bölüme ayrılır. Birinci bölümde kendiniz hakkında ufak bir bilgi yer alır ikinci bölümde ise eğer ayarladıysanız Discord profilinizin anlık durumu bulunur.
 
+- **Ekran Görüntüsü**
+![Img](https://i.imgur.com/lKkwR9r.png)
+
 - **Hakkımda bölümü**
 
 ![Img](https://i.imgur.com/q82di7q.png)
